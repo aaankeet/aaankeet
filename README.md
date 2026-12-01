@@ -1,6 +1,6 @@
 # Hi, I'm Ankit 👋
 
-## 🛡️ Cloud Security Engineer — AWS Security · Threat Detection · Incident Response Automation
+## 🛡️ Cloud Security Engineer — AWS Security · IAM · Terraform · DevSecOps
 
 I build **hands-on AWS security projects** — from hardened multi-account IAM architecture to event-driven threat detection and self-remediating incident response pipelines. I don't just study security fundamentals; I deploy them as working systems with Terraform and automate what most teams do manually.
 
