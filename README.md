@@ -54,5 +54,5 @@ I build **hands-on AWS security projects** — from hardened multi-account IAM a
 
 I'm **open to Cloud Security Engineer roles** — if you're hiring or want to talk, reach out:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](<www.linkedin.com/in/ankit-m-329137436>)
-[![Email](https://img.shields.io/badge/Email-D14836.svg?style=flat&logo=gmail&logoColor=white)](<mailto:thatboyankit@gmail.com>)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaankeet)
+[![Email](https://img.shields.io/badge/Email-D14836.svg?style=flat&logo=gmail&logoColor=white)](mailto:thatboyankit@gmail.com)
