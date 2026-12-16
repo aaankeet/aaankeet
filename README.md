@@ -47,6 +47,7 @@ I build **hands-on AWS security projects** — from hardened multi-account IAM a
 
 - 🏅 `ISC2 CC`
 - 🏅 `Google Cybersecurity Professional Certificate`
+- 🏅 [CyberWarFare Labs - Cloud Security Fundamentals](https://labs.cyberwarfare.live/credential/achievement/6b2277196bb2b728d6e71ba0)
 
 ---
 
