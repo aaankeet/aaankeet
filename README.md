@@ -6,17 +6,6 @@ I build **hands-on AWS security projects** — from hardened multi-account IAM a
 
 ---
 
-### 🔍 What I Work On
-
-- 🚨 **Threat Detection Engineering** — GuardDuty findings, CloudTrail telemetry, and SSH auth logs turned into classified, actionable incidents via EventBridge + Lambda
-- ⚡ **Automated Incident Response** — SOAR-style playbooks that quarantine compromised EC2 instances, auto-restore S3 Block Public Access, and track cases in DynamoDB
-- 🔐 **IAM & Identity Security** — cross-account role chaining with MFA + ExternalId, least-privilege audits, stale-key and MFA-less user detection
-- 🧱 **DevSecOps & IaC Security** — shift-left pipelines with Checkov, custom Semgrep rules, and GitHub Actions security gates
-- 🌐 **Network Hardening** — segmented three-tier VPCs, private endpoints, and centralized logging as code
-- 🎯 **Threat Modeling** — STRIDE analysis, attack-path mapping, and detection engineering for cloud workloads
-
----
-
 ### 🚀 Featured Projects
 
 | 📦 Project | 🎯 What It Does | 🧰 Stack |
@@ -28,20 +17,6 @@ I build **hands-on AWS security projects** — from hardened multi-account IAM a
 | **[secure-cicd-pipeline](https://github.com/aaankeet/secure-cicd-pipeline)** | Shift-left security gates — GitHub Actions workflows for container scanning, Checkov IaC scanning, custom Semgrep rules (hardcoded secrets, eval, sensitive logging), and pre-commit enforcement | `GitHub Actions` `Checkov` `Semgrep` `Terraform` |
 
 > 🛠️ Every repo ships with Terraform IaC, detection logic, and architecture documentation.
-
----
-
-### 🧰 Security Toolbox
-
-**☁️ AWS Security** — GuardDuty · CloudTrail · EventBridge · Security Hub · IAM · KMS · CloudWatch · DynamoDB · SNS · SSM
-
-**🐍 Detection & Response** — Python · Boto3 · Lambda · Step Functions · Sigma
-
-**🏗️ Infrastructure as Code** — Terraform · CloudFormation · Checkov · Semgrep · pre-commit
-
-**📐 Practices** — Least Privilege · CIS Benchmarks · Zero Trust · STRIDE Threat Modeling · Secure SDLC · Incident Response Playbooks
-
----
 
 ### 📜 Certifications
 
